@@ -18,7 +18,7 @@ A command-line Python tool to analyze and transform text files — no external l
 
 ## Requirements
 
-- Python 3.12.3
+- Python 3.12+
 - No external libraries needed — uses only the Python standard library
 
 ---
